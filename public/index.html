@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Group Chat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">WebSocket common room</p>
+        <h1>Real-Time Group Chat</h1>
+      </div>
+      <div class="server-state" id="serverState">Not logged in</div>
+    </header>
+
+    <section class="login-view" id="loginView" aria-label="Login">
+      <form class="login-panel" id="loginForm">
+        <h2>Login to join the group</h2>
+        <label for="usernameInput">Username</label>
+        <input id="usernameInput" type="text" maxlength="24" placeholder="Enter your name" autocomplete="name" required>
+        <label for="roomKeyInput">Room Key</label>
+        <input id="roomKeyInput" type="password" minlength="6" placeholder="Shared encryption key" autocomplete="off" required>
+        <p class="login-note">All users must enter the same room key to decrypt and verify messages.</p>
+        <p class="form-error" id="loginError" role="alert"></p>
+        <div class="login-actions">
+          <button type="submit" id="loginButton">Login and Join</button>
+          <button type="button" class="secondary-button" id="deleteLoginButton">Delete Login</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="chat-view hidden" id="chatView" aria-label="Group chat room">
+      <aside class="participants">
+        <h2>Group Members</h2>
+        <div class="users" id="usersList" aria-label="Online users"></div>
+      </aside>
+
+      <article class="client connected">
+        <header class="client-header">
+          <div>
+            <span class="status-dot" aria-hidden="true"></span>
+            <strong class="username" id="currentUsername"></strong>
+          </div>
+          <div class="header-actions">
+            <span class="connection" id="connectionState">Online</span>
+            <button type="button" class="leave-button" id="leaveButton">Leave</button>
+          </div>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite"></div>
+
+        <form class="composer" id="messageForm">
+          <input class="message-input" id="messageInput" type="text" maxlength="240" placeholder="Type a message" autocomplete="off">
+          <button type="submit">Send</button>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

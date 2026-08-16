@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "6f85e8db-5d47-4959-bd6b-b5842ed90978",
+    "type": "encrypted_message",
+    "username": "Praveen",
+    "senderId": "94126bbd-c340-48d0-8a36-df2bdae04928",
+    "sentAt": "2026-08-15T19:41:18.855Z",
+    "clientSentAt": "2026-08-15T19:41:18.854Z",
+    "algorithm": "AES-256-GCM + HMAC-SHA-256 + ECDSA-P-256",
+    "ciphertext": "ht/4nSrzdhl+M0LmLLNPH9WG",
+    "iv": "IGJ3sh1Op72lw80n",
+    "salt": "xO5cpuq1dTp4Amsv2bV9OQ==",
+    "hmac": "nOXLP/izGzepxVacv+ftN+MygMYpXdkd33DGWAxmmvw=",
+    "signature": "7M8x8dA6DM3CL9zWB1sm3+r/HNzn8Tp05b0R2n2UOBKU34CPxRrsStcBXKQ6pxpLwLebrx6zo0Y8la6L1lZ1ZQ==",
+    "publicKey": "{\"alg\":\"ES256\",\"crv\":\"P-256\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"EC\",\"x\":\"9Tj2_p2GBY5SzHLn7L7Gbv33qURHZAiyjhqL4L0E5Kw\",\"y\":\"PjgC_iDlTJEYrV_3x-DqaW_7IiAgs9DFKhq-aWTXWMs\"}"
+  }
+]
